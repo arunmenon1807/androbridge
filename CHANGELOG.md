@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+- Community guide for GitHub Discussions (`docs/community.md`) with forms for Q&A, Ideas and Show and tell.
+- Repository rulesets as JSON (`.github/rulesets/`): protect `main` and `v*` release tags.
+
 ## [0.1.1] - 2026-11-08
 
 ### Changed

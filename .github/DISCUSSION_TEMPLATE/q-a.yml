@@ -1,0 +1,17 @@
+title: "[Q&A] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please read the [community guide](https://github.com/arunmenon1807/androbridge/blob/main/docs/community.md). Please do not post private file names, photos or device identifiers.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What you tried

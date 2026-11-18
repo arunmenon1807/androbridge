@@ -2,6 +2,10 @@
 
 Thanks for your interest! Bug reports, phone compatibility reports and pull requests are all welcome.
 
+## Questions and ideas
+
+Use GitHub Discussions (see [docs/community.md](docs/community.md)) for questions, ideas and show-and-tell. Issues are for bugs and concrete feature requests.
+
 ## Reporting a bug
 
 Open an issue with the **Bug report** template. The most useful details are your macOS version, Mac (Apple Silicon or Intel), phone model, Android version, whether you're on USB or Wi‑Fi, and what the transfer panel or error message said.

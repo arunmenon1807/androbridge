@@ -1,0 +1,17 @@
+title: "[Show] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share how you use AndroBridge. Please do not post private file names, photos or device identifiers.
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you do or build?
+    validations:
+      required: true
+  - type: textarea
+    id: lessons
+    attributes:
+      label: What worked and what did not
